@@ -1,0 +1,292 @@
+.outfit-font {
+  font-family: "Jost", sans-serif;
+  font-size: 13px;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.icon-service {
+  height: 89px;
+  width: 89px;
+}
+
+.no-margin {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.no-margin > [class*='col-'] {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.font-style {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  text-decoration: none;
+  color: #74706b;
+}
+
+.font-style i {
+  transition: transform 0.3s ease;
+}
+
+.font-style i:hover {
+  color: #ff2020;
+  transform: scaleX(-1);
+}
+
+.font-style.border-right {
+  padding-right: 16px;
+  border-right: 1px solid #ccc;
+}
+
+.img-format {
+  height: 80px;
+  width: 100px;
+}
+
+.img-height {
+  height: 850px;
+}
+
+  .img-height img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* #brand-name {
+  text-decoration: none;
+  color: black;
+  font-size: 26px;
+  font-weight: 400;
+  font-style: bold;
+  font-family: "Jost", sans-serif;
+} */
+
+.txt {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  font-weight: 500;
+  font-style: bold;
+  font-family: "Jost", sans-serif;
+}
+
+.txt-b{
+  text-decoration: none;
+  color: black;
+  font-size: 33px;
+  font-weight: 500;
+  font-style: bold;
+  font-family: "Jost", sans-serif;
+}
+
+.txt:hover {
+  color: #ff2020 !important;
+}
+
+/* For the item section */
+.card-img-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-img-container img {
+  transition: transform 0.4s ease;
+  width: 100%;
+  display: block;
+}
+
+.card-img-container:hover img {
+  transform: scale(1.1); /* zoom in */
+}
+
+.overlay-strip {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  font-weight: 500;
+  font-size: 1rem;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.br-lg {
+  text-decoration: none;
+  color: white;
+  font-size: small;
+  font-family: "Jost", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.br-lg a {
+  text-decoration: none;
+  color: white;
+  font-size: 30px;
+  font-family: "Jost", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.card-img-container:hover .overlay-strip {
+  opacity: 1;
+}
+
+.cards-wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card {
+  margin: 0 .5em;
+}
+
+.f-width {
+  width: 400px;
+  height: 48px;
+}
+
+
+/* Collapse background & toggler style for md */
+@media (max-width: 991.98px) {
+  .img-height {
+  height: 950px;
+}
+
+  .img-height img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+  /* .custom-collapse-bg {
+    background-color: #4c4c4c;
+    padding: 1rem;
+  }
+
+  .navbar-toggler {
+    background-color: #4c4c4c;
+    border: none;
+  }
+
+  /* White hamburger lines */
+  /*.navbar-dark .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255, 255, 255, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+  }
+
+  .custom-collapse-bg .nav-link {
+    color: white;
+    text-align: right;
+  } */
+
+  .navbar-md-bg {
+      background-color: #4c4c4c; /* Bootstrap primary blue, change as needed */
+      color: white;
+    }
+
+    .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,255,255,1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E") !important;
+    }
+
+    .btn-padd {
+    padding: 0 ;
+    margin-bottom: 19px ;
+  }
+
+  .mg-btn {
+    margin-top: 6px;
+  }
+}
+
+/* sm: sale-row simplified, icons inside carousel */
+@media (max-width: 767.98px) {
+  .sale-text {
+    display: none; /* hide the long text */
+  }
+
+  .img-height {
+  height: 850px;
+  width: 100%;
+  object-fit: hidden;
+}
+
+  .img-height img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.bkgcolor {
+  background-color: #4c4c4c;
+}
+
+.bkgcolor button{
+  background-color: #000;
+  margin-left: auto;
+  margin-right: 8px;
+}
+
+.container-fluid {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+  .sale-row {
+    background-color: #000 !important;
+    color: white;
+  }
+
+  .btn-padd {
+    padding: 0 ;
+    margin-bottom: 19px ;
+  }
+
+  .mg-btn {
+    margin-top: 6px;
+  }
+
+  .navbar-toggler{
+    color: white;
+  }
+
+  /* SVG icons float on carousel */
+  .carousel {
+    position: relative;
+  }
+
+  .carousel-icons {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    display: flex;
+    gap: 15px;
+    z-index: 5;
+  }
+
+  .carousel-icons a{
+    color: #ff2020;
+  }
+
+  .navbar {
+    padding: 0;
+  }
+
+  .navbar .row {
+    margin: 0;
+  }
+
+  .navbar .col-12{
+    padding: 0;
+  }
+
+
+}
